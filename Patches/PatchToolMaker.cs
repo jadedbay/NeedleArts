@@ -11,6 +11,7 @@ internal class PatchToolMaker {
     [HarmonyPostfix]
     private static void AddToolItem(ToolItem toolItem) {
         var needleArt = NeedleArtManager.Instance.GetNeedleArtByName(toolItem.name);
+        if (needleArt == null) return;
         needleArt.ToolItem = toolItem;
 
         (needleArt as CrestArt)?.AddUnlockTest();

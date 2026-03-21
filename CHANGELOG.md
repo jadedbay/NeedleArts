@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.3.1
+- Fix compatibility issue with other Needleforge mods not being able to add custom tools
+
 ## v0.3.0
 - Added directional NeedleArt slots to Vesticrest (can equip up to 3 needle arts)
 - Removed previous unlocking logic (now uses the SimpleUnlock logic)
