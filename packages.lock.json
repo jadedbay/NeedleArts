@@ -42,33 +42,33 @@
       },
       "Needleforge": {
         "type": "Direct",
-        "requested": "[0.8.0, )",
-        "resolved": "0.8.0",
-        "contentHash": "Jp5DvPPtrW1OttfbG8+OvGrCyJUsX6HDvYB2CgxVmO4XfQZsdVa5nMoFe7jRFTfJKJRQjO/MrPm3Kqsxq17Fpw==",
+        "requested": "[0.9.0, )",
+        "resolved": "0.9.0",
+        "contentHash": "RgUjquz9hnCeWrdGYGkA0q4aqVhMjfaSbt7+jQu7DJTwrajOlYM+cbsAuXi8bTlo1WdSmQbUKUDCoPH/s0IGOg==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
-          "Silksong.FsmUtil": "0.3.3",
-          "Silksong.PrepatcherPlugin": "1.2.0",
+          "Silksong.FsmUtil": "0.3.16",
+          "Silksong.PrepatcherPlugin": "1.4.0",
           "UnityEngine.Modules": "6000.0.50"
         }
       },
       "Silksong.FsmUtil": {
         "type": "Direct",
-        "requested": "[0.3.5, )",
-        "resolved": "0.3.5",
-        "contentHash": "pMit4zhzdhKhZ8p8Uj/+Tkck7nent6FdONzRtwojhkh3W2WDTZ1ofX84laNm8GUaTSfpEAys+vVRReNW2BWz8Q==",
+        "requested": "[0.3.16, )",
+        "resolved": "0.3.16",
+        "contentHash": "womtQzOnW1UOHrqc+QSWANoJ5X55M7FmpLq8k9parVoOzpYikAOyf7d1Z5jmA/B1SVnk9HeUnQ3qzOhPjkFHLQ==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
-          "Silksong.GameLibs": "1.1.0-silksong1.0.28714",
+          "HarmonyX": "2.9.0",
           "UnityEngine.Modules": "6000.0.50"
         }
       },
       "Silksong.GameLibs": {
         "type": "Direct",
         "requested": "[*-*, )",
-        "resolved": "1.2.0-silksong1.0.29315",
-        "contentHash": "MwcUC0FMUn7aCwYHWgQegOBxNGgNBDie9nfg0GeodqbnfrHOjUZ06sZjq+0Iiz9/WBL8yd511YZujFS91FgVMw=="
+        "resolved": "1.2.0-silksong1.0.30000",
+        "contentHash": "2JPRsmFO5dBwLeIHA3kLlEYtu4BQ0Swdp3E4+J35IQGEujW3npMPot83BvY9wd3N7/Ycy2IfWilWC7fx6Sa3bg=="
       },
       "UnityEngine.Modules": {
         "type": "Direct",
@@ -127,8 +127,8 @@
       },
       "Silksong.PrepatcherPlugin": {
         "type": "Transitive",
-        "resolved": "1.2.0",
-        "contentHash": "51ASSX+kExYKZUl470fR7R7qPFXANKrl/RpiXtLhB2RJl49v1RI6/9+e03bjD1zyGj/BF4ypPMOWeDTyOR8e+Q==",
+        "resolved": "1.4.0",
+        "contentHash": "LvPs6okxm1z53RWo32XA7S3GUYWCK2n950ab7XOjp03m2Hcmus1q5tN5NCX3h0cN+k8yzM6C3BevF0SScNyDwQ==",
         "dependencies": {
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
